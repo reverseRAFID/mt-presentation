@@ -11,7 +11,7 @@ Running total is cumulative. If you are behind at slide 6, cut the second half o
 
 **ON SLIDE**
 - Rover: Taurus (2026)
-- One line: *Built in Dhaka. Tested on Mars.*
+- One line: *Built by dreamers & problem solvers.*
 
 **SPOKEN**
 > Every May, a stretch of desert in Utah becomes Mars. Thirty-eight university teams from around the world bring rovers there. This year, one of them was built in Dhaka — by undergraduates, in a lab at BRAC University.
