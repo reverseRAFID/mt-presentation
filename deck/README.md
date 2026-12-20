@@ -1,4 +1,4 @@
-# BRACU Mongol-Tori · EMK Center STEM fair deck
+# BRACU Mongol-Tori · presentation deck
 
 A fourteen-slide presentation built as a React site, running about seven and a half
 minutes. Every word lives in `src/content/deck.ts` and every number in

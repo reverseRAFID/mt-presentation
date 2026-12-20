@@ -31,10 +31,6 @@ export function S01Cover() {
         <div className="rule" />
       </Reveal>
 
-      <Reveal delay={0.24} className="abs" style={{ left: 96, top: 690 }}>
-        <span className="chip" style={{ background: 'rgba(255,251,247,0.9)' }}>EMK Center STEM Fair · U.S. Embassy Dhaka</span>
-      </Reveal>
-
       {/* The two marks locked up — matched optical height, one baseline, a hairline
           between them — standing in the open desert to the right of the lander, level
           with the middle of the frame. */}

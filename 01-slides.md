@@ -34,7 +34,7 @@ Open on the machine, not the team name. The title of the talk can live in the co
 > The University Rover Challenge is run by The Mars Society, an American non-profit. It has been held since 2007 at the Mars Desert Research Station in Utah, and it is the biggest student robotics competition in the world. This year a hundred and sixteen teams from eighteen countries entered. Thirty-eight made the finals. Over three days, every rover must run field science, deliver cargo, service equipment, and drive itself — with no line of sight to its operators.
 
 **NOTES**
-This is the U.S. anchor of the whole talk and the reason it belongs at this event. Say "American non-profit" out loud. The 116 → 38 funnel is the most legible way to convey difficulty to a non-technical audience.
+This slide sets the scale of the competition. The 116 → 38 funnel is the most legible way to convey difficulty to a non-technical audience.
 
 ---
 
@@ -129,7 +129,7 @@ Be precise about 2020 and 2021 out loud — the URC finals were cancelled both y
 > This May we finished seventh in the world. Ninety-five out of a hundred on the science mission. Third-highest score of any team on equipment servicing. And we were not alone — five Bangladeshi teams reached the finals, and United International University finished third overall, on the podium with Missouri and Monash.
 
 **NOTES**
-Ending on UIU rather than on ourselves is deliberate and it is the right call for this room. It converts a team result into a national one, which is the story the Embassy and EMK actually care about.
+Ending on UIU rather than on ourselves is deliberate and it is the right call for this room. It converts a team result into a national one.
 
 ---
 

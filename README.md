@@ -1,4 +1,4 @@
-# BRACU Mongol-Tori — 5-minute deck (EMK Center / U.S. Embassy STEM fair)
+# BRACU Mongol-Tori — 5-minute deck
 
 Source package for building the React presentation. Read in this order:
 

@@ -7,7 +7,7 @@ const PHOTOS = [
   { src: 'outreach-vnsc.jpg', alt: 'School students around the rover' },
   { src: 'outreach-hypersonic.jpg', alt: 'A student trying the rover arm', pos: 'center 30%' },
   { src: 'auditorium.jpg', alt: 'A full auditorium at an outreach talk' },
-  { src: 'emk-presentation.jpg', alt: 'Presenting at the EMK Center' },
+  { src: 'outreach-presentation.jpg', alt: 'Presenting at an outreach talk' },
 ]
 
 /* Achievements do not come from working alone: the outreach half of the year. */

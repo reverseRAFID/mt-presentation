@@ -1,4 +1,4 @@
-/* The Mongol-Tori mark, from EMK/logo.txt. Black parts use currentColor so the
+/* The Mongol-Tori mark, from brand/logo.txt. Black parts use currentColor so the
    wordmark takes the text ink; the planet keeps its red and orange. */
 export function Logo({ width = 100, wordmark = true }: { width?: number; wordmark?: boolean }) {
   const h = wordmark ? 62 : 44

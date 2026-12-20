@@ -92,16 +92,6 @@ Other listed sponsors: BRAC University, MSI, Turkish Airlines, Altium, Ansys, Ma
 | Technical Advisor | Suhail Haque Rafi |
 | Mentors | Al Mahir Ahmed, Sanzim Khan |
 
-## ✅ Event host
-
-- EMK Center: flagship American Space in Bangladesh since **September 2012**, run jointly by **U.S. Embassy Dhaka and the JAAGO Foundation**
-- Location: Level 6, Grand Delvistaa, CES(A) 1/A, Road 113, Gulshan Ave, Dhaka
-- Facilities: MakerLab, AR/VR lab, recording studio, one of the largest 3D printers in Dhaka, EducationUSA advising centre
-- Part of a network of **700+ American Spaces in 140 countries**
-- U.S. Ambassador to Bangladesh: **Brent T. Christensen**, since 15 January 2026
-
----
-
 ## ⚠️ Conflicts inside your own materials
 
 These matter because the deck will be seen by people who can check. Resolve before the build.
